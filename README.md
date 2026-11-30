@@ -29,8 +29,11 @@ York City, and the [consultation landing page](src/pages/consultation.astro)
 offers remote technical advice across the United States. Both lead to the same
 free discovery-call booking.
 
+The storage submodule supplies the shared website maintenance skill. This checkout no longer registers the Copilot submodule.
+
 ```mermaid
 flowchart LR
+    Storage[Shared storage checkout] --> Skill[Website maintenance skill]
     SOCIAL["Facebook services copy"] --> GUIDE["docs/social-media responsibility guide"]
     Background[Andrew’s public background and work] --> Pages[Homepage and About]
     Pages --> Identity[Portrait, maker stories, and New York connection]
