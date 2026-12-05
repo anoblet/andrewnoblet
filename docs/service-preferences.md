@@ -18,5 +18,6 @@ Apply these when writing site copy, community posts, or proposals. The website's
 - **Free initial review** is the preferred low-friction invitation: offer a no-cost assessment
   of what someone already has, framed as a straight answer rather than a sales consultation.
 
-Applied first to the workspace Nextdoor copy in
-`storage/professional/social/nextdoor-post-2026-11-25.md`.
+Applied first to the Nextdoor copy recorded in the workspace
+(`storage/professional/social/nextdoor-post-2026-11-25.md`); this file is the single
+canonical record of the preference.
